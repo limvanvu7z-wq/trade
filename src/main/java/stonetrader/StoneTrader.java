@@ -17,7 +17,7 @@ public class StoneTrader implements ModInitializer {
     private static final int AMOUNT = 16;
 
     private static final Item[] STONES = {
-        Items.STONE, Items.COBBLESTONE, Items.MOSSY_COBBLESTONE,
+        Items.STONE, Items.SMOOTH_STONE, Items.COBBLESTONE, Items.MOSSY_COBBLESTONE,
         Items.GRANITE, Items.DIORITE, Items.ANDESITE,
         Items.DEEPSLATE, Items.COBBLED_DEEPSLATE, Items.TUFF,
         Items.CALCITE, Items.DRIPSTONE_BLOCK, Items.SANDSTONE,
