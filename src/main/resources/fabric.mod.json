@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "stonetrader",
+  "version": "1.0.0",
+  "name": "Stone Trader",
+  "environment": "*",
+  "entrypoints": { "main": ["stonetrader.StoneTrader"] },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "fabric-api": "*", "java": ">=21" }
+}
